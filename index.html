@@ -1,0 +1,67 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no" />
+  <meta name="theme-color" content="#20262c" />
+  <title>Limitless — Gojo Satoru</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Mono:wght@400;500&family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="./style.css" />
+  <script type="importmap">
+    {"imports":{"three":"https://cdn.jsdelivr.net/npm/three@0.170.0/build/three.module.js"}}
+  </script>
+</head>
+<body>
+  <main id="game">
+    <canvas id="world" aria-label="Three dimensional game world"></canvas>
+    <div class="grain" aria-hidden="true"></div>
+    <header class="topbar">
+      <div class="brand"><span class="brand-mark">∞</span><span>LIMITLESS<span class="brand-sub">FIELD STUDY / 01</span></span></div>
+      <div class="location"><span class="live-dot"></span><span>THE QUIET PLACE</span><span class="location-divider">/</span><span>00:00</span></div>
+      <button class="sound-toggle" id="soundToggle" aria-label="Toggle ambient sound" title="Sound is off">♫ <span>OFF</span></button>
+    </header>
+
+    <section class="identity" aria-label="Character identity">
+      <p class="eyebrow">SPECIAL GRADE SORCERER <span>—</span> 01</p>
+      <h1>Gojo<br><em>Satoru</em></h1>
+      <p class="identity-note">The strongest. At his own pace.</p>
+      <div class="identity-rule"><i></i><span>LIMITLESS / INFINITY</span></div>
+    </section>
+
+    <aside class="world-note">
+      <span class="note-index">01 — 04</span>
+      <p>A world with nowhere to be.<br>Take your time.</p>
+    </aside>
+
+    <div class="reticle" aria-hidden="true"><i></i><b></b></div>
+
+    <footer class="hud">
+      <div class="movement-hint desktop-hint">
+        <div class="key-cluster"><kbd>W</kbd><div><kbd>A</kbd><kbd>S</kbd><kbd>D</kbd></div></div>
+        <span class="hint-copy">MOVE</span>
+        <span class="hint-divider"></span>
+        <kbd class="wide-key">SHIFT</kbd><span class="hint-copy">RUN</span>
+        <span class="hint-divider"></span>
+        <span class="mouse-symbol">↔</span><span class="hint-copy">LOOK</span>
+      </div>
+      <div class="ability" id="ability">
+        <button id="infinityButton" class="ability-icon" aria-label="Activate Infinity"><span>∞</span><kbd>E</kbd></button>
+        <div class="ability-label"><span>INFINITY</span><small id="abilityStatus">READY TO ACTIVATE</small></div>
+        <div class="ability-meter"><i id="abilityMeter"></i></div>
+      </div>
+      <div class="speed-readout"><span class="speed-value" id="speedValue">0.0</span><span class="speed-unit">M/S</span><span class="speed-bar"><i id="speedBar"></i></span></div>
+    </footer>
+
+    <div id="touchControls" class="touch-controls" aria-label="Touch movement controls">
+      <div id="joystick" class="joystick"><div class="stick"></div></div>
+      <button id="runTouch" class="touch-run">RUN</button>
+      <button id="infinityTouch" class="touch-infinity">∞</button>
+    </div>
+    <div id="toast" class="toast">DRAG TO LOOK <span>·</span> WASD TO MOVE</div>
+    <div class="vignette" aria-hidden="true"></div>
+  </main>
+  <script type="module" src="./game.js"></script>
+</body>
+</html>
